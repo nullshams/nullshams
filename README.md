@@ -9,7 +9,8 @@ A passionate **software engineering student** with deep interests in **Cybersecu
 **Languages:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) 
 ![Bash](https://img.shields.io/badge/Bash-121011?logo=gnubash&logoColor=white)
-![SQL](https://skillicons.dev/icons?i=mysql,postgres)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
 **Tools:**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
